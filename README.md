@@ -1,1 +1,1 @@
-# Accident-prediction-system-naive-bayes
+# accident-prediction-system-naive-bayes
